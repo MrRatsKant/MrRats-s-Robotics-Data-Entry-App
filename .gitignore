@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+dist/
+android/app/build/
+android/.gradle/
+android/build/
+*.apk
+*.keystore
+.DS_Store
+.env
+.env.local
+*.log
+android/gradle/
+android/gradlew
+android/gradlew.bat
